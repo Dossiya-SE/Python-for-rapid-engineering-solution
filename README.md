@@ -24,17 +24,7 @@ The project studies multivariate structure in [`heart1.csv`](heart1.csv), includ
 
 Covariance is scale-sensitive. Correlation is used here as an **association diagnostic**, not evidence of causation.
 
-## Evidence status
 
-| Object | Status |
-|---|---|
-| [`heart1.csv`](heart1.csv) | committed dataset |
-| [`Project1_Dossiya.pdf`](Project1_Dossiya.pdf) | committed report |
-| three diagnostic figures | committed generated outputs |
-| [`Problem1_of_Project1.py`](Problem1_of_Project1.py) | **placeholder code**, not the figure-generating analysis |
-| Evidence-integrity workflow | automated artifact/schema check |
-
-Current state: **artifact-verifiable but not yet source-reproducible** because the full generating analysis notebook/script is not publicly committed.
 
 ## Interpretation boundary
 
