@@ -4,17 +4,24 @@
 
 EEE 591 | Arizona State University
 
-Python-based mathematical modeling, scientific visualization, simulation automation and memory-constrained classification.
+Applied mathematics and Python implementations for numerical computation, engineering simulation and data-driven modeling.
 
 ## Projects
 
-| Project | Mathematical and computational methods | Evidence |
+| Investigation | Mathematical and computational methods | Coursework evidence |
 |---|---|---|
-| [1 · Exploratory Data Analysis](projects/eda/README.md) | Descriptive statistics, covariance, Pearson correlation, scatter matrices | 270 observations; 13 predictors; 1 target |
-| [4 · CMOS Inverter-Chain Optimization](projects/project4/README.md) | HSPICE automation, discrete parameter sweep, geometric sizing | 36 successful simulations; minimum delay 0.7174 ns |
-| [Final · Adaptive Controlled Chunked Gaussian Classifier](projects/final/README.md) | Diagonal Gaussian discrimination, missing-data estimation, vectorized scoring, controlled Dask parallelism | Designed for 100,000 samples, 10,000 features and 100 classes |
+| [Project 1 — Statistical Learning](projects/project1-statistical-learning/README.md) | Covariance, correlation, classification, majority voting | 86.42% archived accuracy |
+| [Project 2 — PCA and Neural Networks](projects/project2-dimensionality-reduction/README.md) | Dimensionality reduction, MLP, parameter sweep | 85.71% at 11 components |
+| [Project 3 — Nonlinear Diode Modeling](projects/project3-nonlinear-modeling/README.md) | Nonlinear root finding, least squares | Ideality factor 1.07 |
+| [Project 4 — CMOS Inverter Optimization](projects/project4/README.md) | HSPICE automation, discrete optimization | 36 simulations; 0.7174 ns minimum delay |
+| [Final — Chunked Gaussian Classifier](projects/final/README.md) | Missing-data estimation, Gaussian discrimination, parallel computation | Designed for 100,000 samples and 10,000 features |
+| [Extra Credit — Bit Demodulation](projects/extra-credit/README.md) | Classical phase estimation, MLP classification | Archived BER: 4.35% classical; 4.80% ML |
 
-## Computational Evidence
+## [Homework and Additional Assignment](homework/README.md)
+
+Number theory, numerical quadrature, modified nodal analysis, Monte Carlo simulation, differential equations, Fourier filtering, object-oriented computation and ensemble learning.
+
+## Computational evidence
 
 <p align="center">
   <img src="assets/correlation_heatmap.png" width="31%" alt="Absolute correlation heatmap" />
@@ -22,16 +29,10 @@ Python-based mathematical modeling, scientific visualization, simulation automat
   <img src="assets/pairplot.png" width="31%" alt="Pairwise scatter matrix" />
 </p>
 
-**Inverter-chain sweep:** 30 pF load; best tested design: fan = 3, seven stages. [Numerical results](projects/project4/results_sweep.csv).
-
-**Gaussian classifier:** ten 1,000-feature chunks; two concurrent chunks activate 20% of features against a 25% limit. Full-scale accuracy and runtime are not documented in the supplied files.
+[Exploratory data analysis](projects/eda/README.md) · [Inverter-chain numerical sweep](projects/project4/results_sweep.csv)
 
 ## Reproducibility
 
-- EDA: original implementation restored from repository history, replacing placeholder code. Archived figures are artifact-verifiable but not yet source-reproducible until equivalence is checked.
-- HSPICE: archived sweep results are internally consistent; rerunning requires licensed HSPICE and the CMOS model library.
-- Classifier: source available; rerunning requires the original Parquet dataset.
-
-Correlation is used here as an **association diagnostic**, not evidence of causation.
+EDA, HSPICE and final classifier source are available. Additional coursework source is prepared but pending transfer and course-permission review. Original EDA source replaced placeholder code; archived figures remain artifact-verifiable but not yet source-reproducible until equivalence is checked. Correlation is used here as an **association diagnostic**, not evidence of causation.
 
 [Dependencies](requirements.txt) · [MIT License](LICENSE)
