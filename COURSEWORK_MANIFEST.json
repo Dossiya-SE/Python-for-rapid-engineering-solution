@@ -1,0 +1,177 @@
+[
+  {
+    "path": "homework/HW01/hw1-1.py",
+    "original_sha256": "64f77a5a64dd69600c08e9fddb65bccf2b3fe82eb956969649f54790e2c3aab9",
+    "prepared_sha256": "8ca5ed88e8375d2613296e6ab624d593fb1784414300390e7e8f9f858fc4a2df"
+  },
+  {
+    "path": "homework/HW01/hw1_591-1.py",
+    "original_sha256": "660bd980f32530f737e1e8ff181f0353b2c34fa22dbdf42ff5149518b6fc7eef",
+    "prepared_sha256": "dcd9cd1323a55413fdfcc4b4176649377cc9c952285682552c67869c4c9af784"
+  },
+  {
+    "path": "homework/HW02/hw2.py",
+    "original_sha256": "63cc09f45f1775de8acef275b588cc718beaa601d7d713fc564e9fa25d565906",
+    "prepared_sha256": "c1c9687bf0823729be4fe73451a7d4aa5898592eb0b375000056c6c276b59c22"
+  },
+  {
+    "path": "homework/HW02/hw2_591.py",
+    "original_sha256": "8b9b8c44792dbb24fa684846e2e2f77bdd47466e3d68a3b66046cd7d43bb313b",
+    "prepared_sha256": "cf90e12016e174bf00830a815de6fbbb7ce0fb0eac2ca025fcbbc7d788f15d79"
+  },
+  {
+    "path": "homework/HW03/hw3.py",
+    "original_sha256": "6efb6eea419e43c0a964e619a42e88a5689b8874a02f2fae6e39b9b8aec317a6",
+    "prepared_sha256": "6efb6eea419e43c0a964e619a42e88a5689b8874a02f2fae6e39b9b8aec317a6"
+  },
+  {
+    "path": "homework/HW03/HW3_MNA_full_updated_code_only_recommended_comments.ipynb",
+    "original_sha256": "c7d5b09e1d468d9997467882189c22e6da1cb7fc565f29084752004bd5d92a97",
+    "prepared_sha256": "2b4bea2b2aec880c02a6ecba71a85ff8207312b95220d2e024334f704fae72ca"
+  },
+  {
+    "path": "homework/HW04/hw4.py",
+    "original_sha256": "921dffbb6ec3947d36df6b9fb4e0f462861b100e0583685300b6eef579d02fb3",
+    "prepared_sha256": "921dffbb6ec3947d36df6b9fb4e0f462861b100e0583685300b6eef579d02fb3"
+  },
+  {
+    "path": "homework/HW04/HW4_591.py",
+    "original_sha256": "24c81fc542f8fe5a3d8c4dc181df1bfde842c5dfee9b931210a7e32b5d2b7f88",
+    "prepared_sha256": "4b47ea2b96e5eb1a73b663f9306caad56608e0308fe16ba955263cccd2cc0dff"
+  },
+  {
+    "path": "homework/HW04/HW_M4_Retirement_Wealth_Simulator.ipynb",
+    "original_sha256": "edd98d8662ca32f85a10ea8bc5fa8c5fe5de5a8e5b1cdc523e8a99c358411c52",
+    "prepared_sha256": "412adfa4cfc8ef7b9e682be418d31fb9c0ed6a3137f88d760404c1d4633bff88"
+  },
+  {
+    "path": "homework/HW06/hw6.py",
+    "original_sha256": "6d5f475ab352ddb716f070aa4265a5d620f6094c897882b4413f99b40a1241b7",
+    "prepared_sha256": "6d5f475ab352ddb716f070aa4265a5d620f6094c897882b4413f99b40a1241b7"
+  },
+  {
+    "path": "homework/HW06/HW_M10_Dossiya_Dakou_code_cells_only.ipynb",
+    "original_sha256": "84d20705280030a46b95f7300c2a3c93a0619c18315ac4c2f056fcdf56df7e60",
+    "prepared_sha256": "8cb0f2433761f794a8cfe9ea7f45796536c59e3072f8fd046643ee73c1e7aa11"
+  },
+  {
+    "path": "homework/HW07/hw7.py",
+    "original_sha256": "6d449af7eea53a0df7d24bc211074ad5b19de0d6f526b833ff071f0122fb5fbf",
+    "prepared_sha256": "6d449af7eea53a0df7d24bc211074ad5b19de0d6f526b833ff071f0122fb5fbf"
+  },
+  {
+    "path": "homework/HW07/HW_M11_Dossiya_Dakou_same_style.ipynb",
+    "original_sha256": "1b09d8a2cde08bb21fe55b1ca94f1c4fdd66e2d9256a7d1e0fc16e9f799f92d0",
+    "prepared_sha256": "14879a1d82dcfee3e2f8b788268e40464d1175bb688d691a1b0ffa76fa3ddea4"
+  },
+  {
+    "path": "homework/HW08/H8_Dossiya_Dakou.py",
+    "original_sha256": "3daca358caef17d33d815b40ab90cbc9ae9e4830d16fc372213168d20cd93581",
+    "prepared_sha256": "3daca358caef17d33d815b40ab90cbc9ae9e4830d16fc372213168d20cd93581"
+  },
+  {
+    "path": "homework/HW08/HW8_Dossiya_Dakou_Notebook.ipynb",
+    "original_sha256": "4ba6f76941f64a77fa550b5216eca57ff45e5e894a84cb9bf5843462df168c60",
+    "prepared_sha256": "556cb605b21965fb3533b4ea28f9d7475a0ccfe46686921b9d7f62373782afda"
+  },
+  {
+    "path": "homework/HW09/Dossiya_Dakou_HW_M13_GUI_Front_Fix.py",
+    "original_sha256": "a29569134371a446c3788d3b3e4f1542a04e110f4ff7f164e26a950a87328d2a",
+    "prepared_sha256": "a29569134371a446c3788d3b3e4f1542a04e110f4ff7f164e26a950a87328d2a"
+  },
+  {
+    "path": "homework/HW09/Dossiya_Dakou_HW_M13_Boxed_Aligned_Cells.ipynb",
+    "original_sha256": "421d1c9cd958a77f19a6fe50ef66ddea1a5cede8d3a646feabba1ac2787f845d",
+    "prepared_sha256": "fbf47d3dc5f6f2203db2041226412820545345d27d2d14f3a09e32c749e3ee45"
+  },
+  {
+    "path": "homework/additional/HW591.py",
+    "original_sha256": "9eb47d4cbec5a1986f44cc908795442d5d269b969da9ecf0038fd7a79f8c680b",
+    "prepared_sha256": "c4388d024f549367d405807c39bd6b2418e7f8eaf0f40054ab6bfe624c2c3742"
+  },
+  {
+    "path": "homework/additional/hw591_notebookc_cell_by_cell_models_commented.ipynb",
+    "original_sha256": "6df4c92fb522a741a7ec1b245d81ff69cc9bc59dff4f9a9d5b07200ad73e19e9",
+    "prepared_sha256": "8d03e3aa1706d2199e0be9abd0ba00fd8b560a49aad988a6d5d32c94fdafbf07"
+  },
+  {
+    "path": "projects/project1-statistical-learning/Project1_Problem1.py",
+    "original_sha256": "32dcee7a60aca7f44395b971bea9a1bc705fd282932ac2251c5cd0e9f5eea390",
+    "prepared_sha256": "32dcee7a60aca7f44395b971bea9a1bc705fd282932ac2251c5cd0e9f5eea390"
+  },
+  {
+    "path": "projects/project1-statistical-learning/Project1_Problem2.py",
+    "original_sha256": "42296a91758146816dba814f2c52a19ee7214f7af4f5c558727982a4ef1a6c23",
+    "prepared_sha256": "42296a91758146816dba814f2c52a19ee7214f7af4f5c558727982a4ef1a6c23"
+  },
+  {
+    "path": "projects/project1-statistical-learning/Project1_591.py",
+    "original_sha256": "ff6d39be64064b7a6bcaa7c13f5cc4e97f81f8c2d48e9c9bf224821284e52ea3",
+    "prepared_sha256": "ff6d39be64064b7a6bcaa7c13f5cc4e97f81f8c2d48e9c9bf224821284e52ea3"
+  },
+  {
+    "path": "projects/project1-statistical-learning/project1_591_final_notebook.ipynb",
+    "original_sha256": "94de1afe11e8b966de08b70bb356004f15969081a9fffdc2f71df3e7774bac33",
+    "prepared_sha256": "8ed85618f95d814e68bcb03415c65fa7bcd0d4828a61f1f9e4f76862dc4c1c75"
+  },
+  {
+    "path": "projects/project1-statistical-learning/project1_591_ensemble_results.csv",
+    "original_sha256": "b19c6cd3e981694987bb2489f2b645525a65ecb509f36e6cd9a063e75fda9e5b",
+    "prepared_sha256": "b19c6cd3e981694987bb2489f2b645525a65ecb509f36e6cd9a063e75fda9e5b"
+  },
+  {
+    "path": "projects/project1-statistical-learning/problem2_model_results.csv",
+    "original_sha256": "fc58b1ccd12508eec0714db187588f6114a1e53e6296a0e8b2c757cc3f4dcbce",
+    "prepared_sha256": "fc58b1ccd12508eec0714db187588f6114a1e53e6296a0e8b2c757cc3f4dcbce"
+  },
+  {
+    "path": "projects/project2-dimensionality-reduction/proj2.py",
+    "original_sha256": "b452b5ad30c9adc62d27305e014629fd29bfa945eb2b7a451456f471661b5ad3",
+    "prepared_sha256": "b452b5ad30c9adc62d27305e014629fd29bfa945eb2b7a451456f471661b5ad3"
+  },
+  {
+    "path": "projects/project2-dimensionality-reduction/proj2.ipynb",
+    "original_sha256": "8f8c8cf274b958659030c7afc1fdac007da64dd1e535efe4f8a07beeb04e30e5",
+    "prepared_sha256": "75eda749071d0000c774d8f728c87715c45f27fc4ff662bab3075b313a8bd93d"
+  },
+  {
+    "path": "projects/project2-dimensionality-reduction/proj2_accuracy_vs_components.png",
+    "original_sha256": "613dc50eca58976e18349e4cc4a493bed6bc6b4cb2d4ee9c6c5cb110cd0b663f",
+    "prepared_sha256": "613dc50eca58976e18349e4cc4a493bed6bc6b4cb2d4ee9c6c5cb110cd0b663f"
+  },
+  {
+    "path": "projects/project3-nonlinear-modeling/project3.py",
+    "original_sha256": "2149e5de5e2b773c8b61913cd8c115d538c711e2f9c60b84f2e0f5e12834b2b7",
+    "prepared_sha256": "2149e5de5e2b773c8b61913cd8c115d538c711e2f9c60b84f2e0f5e12834b2b7"
+  },
+  {
+    "path": "projects/project3-nonlinear-modeling/Project_3_fixed_notebook_nice_cell_headers.ipynb",
+    "original_sha256": "4661c3c7b54f3ff55dc042b47385ae3f4dd5d9736833b469bc3ab9b72ae8a546",
+    "prepared_sha256": "ab08c778816f4c8c242d00dbd8bdfadc91e82dee6ae6e4b884936a4d3856b7a5"
+  },
+  {
+    "path": "projects/project3-nonlinear-modeling/problem1_plot.png",
+    "original_sha256": "915255677292305e8d5813009b60dff1efac45e0df031d1bccf16cd6ed45932b",
+    "prepared_sha256": "915255677292305e8d5813009b60dff1efac45e0df031d1bccf16cd6ed45932b"
+  },
+  {
+    "path": "projects/project3-nonlinear-modeling/problem2_fit_plot.png",
+    "original_sha256": "020260f335c9e898fc7e88afa5cdb5f3e807b16a9408de1160128eeaa71794f9",
+    "prepared_sha256": "020260f335c9e898fc7e88afa5cdb5f3e807b16a9408de1160128eeaa71794f9"
+  },
+  {
+    "path": "projects/project3-nonlinear-modeling/problem2_residuals.png",
+    "original_sha256": "55a6f771c4c710c15fcbbce037fa5bdd4d5b15d23f645276a5a7b49c595948df",
+    "prepared_sha256": "55a6f771c4c710c15fcbbce037fa5bdd4d5b15d23f645276a5a7b49c595948df"
+  },
+  {
+    "path": "projects/extra-credit/Extra_Credit_Project.py",
+    "original_sha256": "5ef76d117498370ea3b08154ce0bd8ad0cba3e88f808b3dee2b76f0531ce4a57",
+    "prepared_sha256": "9ffd14c72b1b9c8d65685908f0092cc54afc2049dc8c654cf5e9cbddecc0c682"
+  },
+  {
+    "path": "projects/extra-credit/ExtraCredit_ML_Bit_Demodulator.ipynb",
+    "original_sha256": "47a1dd3ccd1181d3fe4345e06298971f9eac71c55ebe800c42923aaa96aee9dd",
+    "prepared_sha256": "809353e50e3ec0aedde2d81615991857d414dd4b08db6f22bd6ca4a3653c9d87"
+  }
+]

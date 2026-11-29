@@ -1,0 +1,7 @@
+Method,Accuracy
+Logistic Regression,0.8641975308641975
+K-Nearest Neighbor,0.8641975308641975
+Support Vector Machines,0.8518518518518519
+Perceptron,0.8148148148148148
+Random Forest,0.8148148148148148
+Decision Tree,0.8024691358024691
