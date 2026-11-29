@@ -12,8 +12,8 @@ Principal component analysis, multilayer perceptron classification, component sw
 
 ## Implementation
 
-Prepared source files: proj2.py; proj2.ipynb; proj2_accuracy_vs_components.png.
+[proj2.ipynb](proj2.ipynb) · [proj2.py](proj2.py) · [proj2_accuracy_vs_components.png](proj2_accuracy_vs_components.png)
 
 Dependencies: NumPy, pandas, Matplotlib, scikit-learn; sonar_all_data_2.csv.
 
-Source bundle prepared from original coursework; publication of these files remains pending transfer and course-permission review. Results are archived coursework outcomes.
+Published source is based on the original coursework. Results are archived coursework outcomes.

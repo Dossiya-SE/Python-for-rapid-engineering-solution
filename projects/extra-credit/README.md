@@ -12,8 +12,8 @@ Archived example: classical BER 4.35%, ML BER 4.80%.
 
 ## Implementation
 
-Prepared source files: Extra_Credit_Project.py; ExtraCredit_ML_Bit_Demodulator.ipynb.
+[ExtraCredit_ML_Bit_Demodulator.ipynb](ExtraCredit_ML_Bit_Demodulator.ipynb) · [Extra_Credit_Project.py](Extra_Credit_Project.py)
 
 Dependencies: NumPy, Matplotlib, scikit-learn.
 
-Source bundle prepared from original coursework; publication of these files remains pending transfer and course-permission review. Results are archived coursework outcomes.
+Published source is based on the original coursework. Results are archived coursework outcomes.

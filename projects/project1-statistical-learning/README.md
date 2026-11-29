@@ -12,8 +12,8 @@ Multivariate exploratory analysis, six classification algorithms and majority-vo
 
 ## Implementation
 
-Prepared source files: Project1_Problem1.py; Project1_Problem2.py; Project1_591.py; project1_591_final_notebook.ipynb.
+[Project1_591.py](Project1_591.py) · [Project1_Problem1.py](Project1_Problem1.py) · [Project1_Problem2.py](Project1_Problem2.py) · [problem2_model_results.csv](problem2_model_results.csv) · [project1_591_ensemble_results.csv](project1_591_ensemble_results.csv) · [project1_591_final_notebook.ipynb](project1_591_final_notebook.ipynb)
 
 Dependencies: NumPy, pandas, Matplotlib, seaborn, scikit-learn; heart1.csv.
 
-Source bundle prepared from original coursework; publication of these files remains pending transfer and course-permission review. Results are archived coursework outcomes.
+Published source is based on the original coursework. Results are archived coursework outcomes.
