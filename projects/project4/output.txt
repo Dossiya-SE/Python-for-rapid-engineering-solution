@@ -1,0 +1,42 @@
+fan = 2, num_inverters = 1, tphl = 6.410e-08
+fan = 3, num_inverters = 1, tphl = 6.410e-08
+fan = 4, num_inverters = 1, tphl = 6.410e-08
+fan = 5, num_inverters = 1, tphl = 6.410e-08
+fan = 6, num_inverters = 1, tphl = 6.410e-08
+fan = 7, num_inverters = 1, tphl = 6.410e-08
+fan = 2, num_inverters = 3, tphl = 1.628e-08
+fan = 3, num_inverters = 3, tphl = 7.411e-09
+fan = 4, num_inverters = 3, tphl = 4.489e-09
+fan = 5, num_inverters = 3, tphl = 3.098e-09
+fan = 6, num_inverters = 3, tphl = 2.241e-09
+fan = 7, num_inverters = 3, tphl = 1.780e-09
+fan = 2, num_inverters = 5, tphl = 4.429e-09
+fan = 3, num_inverters = 5, tphl = 1.262e-09
+fan = 4, num_inverters = 5, tphl = 7.930e-10
+fan = 5, num_inverters = 5, tphl = 7.278e-10
+fan = 6, num_inverters = 5, tphl = 7.555e-10
+fan = 7, num_inverters = 5, tphl = 8.151e-10
+fan = 2, num_inverters = 7, tphl = 1.551e-09
+fan = 3, num_inverters = 7, tphl = 7.174e-10
+fan = 4, num_inverters = 7, tphl = 7.578e-10
+fan = 5, num_inverters = 7, tphl = 8.638e-10
+fan = 6, num_inverters = 7, tphl = 9.757e-10
+fan = 7, num_inverters = 7, tphl = 1.096e-09
+fan = 2, num_inverters = 9, tphl = 8.827e-10
+fan = 3, num_inverters = 9, tphl = 7.968e-10
+fan = 4, num_inverters = 9, tphl = 9.430e-10
+fan = 5, num_inverters = 9, tphl = 1.104e-09
+fan = 6, num_inverters = 9, tphl = 1.269e-09
+fan = 7, num_inverters = 9, tphl = 1.432e-09
+fan = 2, num_inverters = 11, tphl = 8.231e-10
+fan = 3, num_inverters = 11, tphl = 9.532e-10
+fan = 4, num_inverters = 11, tphl = 1.147e-09
+fan = 5, num_inverters = 11, tphl = 1.348e-09
+fan = 6, num_inverters = 11, tphl = 1.559e-09
+fan = 7, num_inverters = 11, tphl = 1.763e-09
+
+Best values were:
+  fan = 3
+  num_inverters = 7
+  tphl = 7.174e-10
+  full sweep saved to results_sweep.csv

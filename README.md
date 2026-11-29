@@ -1,52 +1,37 @@
 # Python for Rapid Engineering Solutions
 
-**Scientific Computing · Statistical Analysis · Engineering Applications**
+**Scientific Computing · Statistical Learning · Engineering Optimization**
 
 EEE 591 | Arizona State University
 
-## Overview
+Python-based mathematical modeling, scientific visualization, simulation automation and memory-constrained classification.
 
-Application of Python to multivariate data exploration, statistical computation and scientific visualization. The case study investigates associations among recorded variables in a heart dataset.
+## Projects
 
-## Mathematical Methods
-
-**270 observations · 13 predictors · 1 target (`a1p2`)**
-
-| Method | Computational output |
-|---|---|
-| Descriptive statistics | Distributions and summary statistics |
-| Sample covariance | Absolute covariance matrix and ranked pairs |
-| Pearson correlation | Absolute correlation matrix and target associations |
-| Multivariate exploration | Scatter matrix and class-wise visualization |
-
-```math
-S=\frac{1}{n-1}\sum_{k=1}^{n}(x_k-\bar{x})(x_k-\bar{x})^\top,
-\qquad r_{ij}=\frac{S_{ij}}{\sqrt{S_{ii}S_{jj}}}.
-```
-
-Covariance is scale-dependent. Correlation is used here as an **association diagnostic**, not evidence of causation. Absolute values retain magnitude, not direction.
+| Project | Mathematical and computational methods | Evidence |
+|---|---|---|
+| [1 · Exploratory Data Analysis](projects/eda/README.md) | Descriptive statistics, covariance, Pearson correlation, scatter matrices | 270 observations; 13 predictors; 1 target |
+| [4 · CMOS Inverter-Chain Optimization](projects/project4/README.md) | HSPICE automation, discrete parameter sweep, geometric sizing | 36 successful simulations; minimum delay 0.7174 ns |
+| [Final · Adaptive Controlled Chunked Gaussian Classifier](projects/final/README.md) | Diagonal Gaussian discrimination, missing-data estimation, vectorized scoring, controlled Dask parallelism | Designed for 100,000 samples, 10,000 features and 100 classes |
 
 ## Computational Evidence
 
-<p align="center"><img src="assets/eda-mathematical-map.svg" width="100%" alt="Mathematical framework for exploratory data analysis" /></p>
-
 <p align="center">
-  <img src="assets/correlation_heatmap.png" width="32%" alt="Correlation heatmap" />
-  <img src="assets/covariance_heatmap.png" width="32%" alt="Covariance heatmap" />
-  <img src="assets/pairplot.png" width="32%" alt="Pairwise scatter matrix" />
+  <img src="assets/correlation_heatmap.png" width="31%" alt="Absolute correlation heatmap" />
+  <img src="assets/covariance_heatmap.png" width="31%" alt="Absolute covariance heatmap" />
+  <img src="assets/pairplot.png" width="31%" alt="Pairwise scatter matrix" />
 </p>
+
+**Inverter-chain sweep:** 30 pF load; best tested design: fan = 3, seven stages. [Numerical results](projects/project4/results_sweep.csv).
+
+**Gaussian classifier:** ten 1,000-feature chunks; two concurrent chunks activate 20% of features against a 25% limit. Full-scale accuracy and runtime are not documented in the supplied files.
 
 ## Reproducibility
 
-The original Python implementation was recovered from [repository history](https://github.com/Dossiya-SE/Python-for-rapid-engineering-solution/blob/a4b85a94d0ffa67e5802429f5ecb5b6f9e9f2be6/Problem1_of_Project1.py), replacing placeholder code.
+- EDA: original implementation restored from repository history, replacing placeholder code. Archived figures are artifact-verifiable but not yet source-reproducible until equivalence is checked.
+- HSPICE: archived sweep results are internally consistent; rerunning requires licensed HSPICE and the CMOS model library.
+- Classifier: source available; rerunning requires the original Parquet dataset.
 
-```bash
-python -m pip install -r requirements.txt
-MPLBACKEND=Agg python Problem1_of_Project1.py
-```
+Correlation is used here as an **association diagnostic**, not evidence of causation.
 
-Outputs are written to `problem1_outputs/`. The archived figures remain artifact-verifiable but not yet source-reproducible until their equivalence to regenerated outputs is verified. Dataset provenance and clinical validity remain unverified.
-
-## Resources
-
-[Technical report](Project1_Dossiya.pdf) · [Dataset](heart1.csv) · [Python source](Problem1_of_Project1.py) · [Dependencies](requirements.txt) · [MIT License](LICENSE)
+[Dependencies](requirements.txt) · [MIT License](LICENSE)
