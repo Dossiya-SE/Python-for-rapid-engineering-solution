@@ -66,3 +66,37 @@ jobs:
 
           print(f'Evidence integrity passed: {row_count} CSV rows; {len(required)} required artifacts.')
           PY
+
+      - name: Install analysis dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Regenerate analysis outputs
+        env:
+          MPLBACKEND: Agg
+        run: python Problem1_of_Project1.py
+
+      - name: Verify regenerated outputs
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import pandas as pd
+          import numpy as np
+
+          data = pd.read_csv('heart1.csv')
+          assert data.shape == (270, 14)
+          assert 'a1p2' in data.columns and set(data['a1p2']) == {1, 2}
+          root = Path('problem1_outputs')
+          for name in ('corr_heatmap.png', 'cov_heatmap.png', 'pairplot.png'):
+              path = root / name
+              assert path.is_file() and path.stat().st_size > 0, name
+          for kind, expected in [('correlation', data.corr().abs()), ('covariance', data.cov().abs())]:
+              actual = pd.read_csv(root / f'{kind}_matrix_abs.csv', index_col=0)
+              assert list(actual.index) == list(expected.index)
+              assert list(actual.columns) == list(expected.columns)
+              np.testing.assert_allclose(actual, expected, rtol=1e-12, atol=1e-12)
+              target = pd.read_csv(root / f'{kind}_with_target_abs.csv', index_col=0).iloc[:, 0]
+              expected_target = expected['a1p2'].drop('a1p2').sort_values(ascending=False)
+              assert list(target.index) == list(expected_target.index)
+              np.testing.assert_allclose(target, expected_target, rtol=1e-12, atol=1e-12)
+          print('Regenerated outputs match independently computed matrix and target values.')
+          PY

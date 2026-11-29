@@ -1,37 +1,52 @@
-# Python for Rapid Engineering Solutions — EDA Evidence Archive
+# Python for Rapid Engineering Solutions
 
-**EEE 591 · Dossiya Dakou**
+**Scientific Computing · Statistical Analysis · Engineering Applications**
 
-<p align="center"><img src="assets/eda-mathematical-map.svg" width="100%" alt="EDA feature, covariance, correlation and evidence map" /></p>
+EEE 591 | Arizona State University
 
-## Generated evidence
+## Overview
 
-<p align="center">
-  <img src="assets/correlation_heatmap.png" width="31%" alt="Correlation heatmap" />
-  <img src="assets/covariance_heatmap.png" width="31%" alt="Covariance heatmap" />
-  <img src="assets/pairplot.png" width="31%" alt="Pair plot" />
-</p>
+Application of Python to multivariate data exploration, statistical computation and scientific visualization. The case study investigates associations among recorded variables in a heart dataset.
 
-The project studies multivariate structure in [`heart1.csv`](heart1.csv), including the declared target `a1p2`.
+## Mathematical Methods
 
-## Mathematical objects
+**270 observations · 13 predictors · 1 target (`a1p2`)**
+
+| Method | Computational output |
+|---|---|
+| Descriptive statistics | Distributions and summary statistics |
+| Sample covariance | Absolute covariance matrix and ranked pairs |
+| Pearson correlation | Absolute correlation matrix and target associations |
+| Multivariate exploration | Scatter matrix and class-wise visualization |
 
 ```math
-\Sigma=E[(X-\mu)(X-\mu)^T],
-\qquad
-\rho_{ij}=\frac{\Sigma_{ij}}{\sigma_i\sigma_j}.
+S=\frac{1}{n-1}\sum_{k=1}^{n}(x_k-\bar{x})(x_k-\bar{x})^\top,
+\qquad r_{ij}=\frac{S_{ij}}{\sqrt{S_{ii}S_{jj}}}.
 ```
 
-Covariance is scale-sensitive. Correlation is used here as an **association diagnostic**, not evidence of causation.
+Covariance is scale-dependent. Correlation is used here as an **association diagnostic**, not evidence of causation. Absolute values retain magnitude, not direction.
 
+## Computational Evidence
 
+<p align="center"><img src="assets/eda-mathematical-map.svg" width="100%" alt="Mathematical framework for exploratory data analysis" /></p>
 
-## Interpretation boundary
+<p align="center">
+  <img src="assets/correlation_heatmap.png" width="32%" alt="Correlation heatmap" />
+  <img src="assets/covariance_heatmap.png" width="32%" alt="Covariance heatmap" />
+  <img src="assets/pairplot.png" width="32%" alt="Pairwise scatter matrix" />
+</p>
 
-EDA can reveal association, redundancy, scale structure and unusual geometry. It does **not** establish causality, clinical validity, statistical significance, predictive generalization or a production model.
+## Reproducibility
 
-## Closure gate
+The original Python implementation was recovered from [repository history](https://github.com/Dossiya-SE/Python-for-rapid-engineering-solution/blob/a4b85a94d0ffa67e5802429f5ecb5b6f9e9f2be6/Problem1_of_Project1.py), replacing placeholder code.
 
-`exact source → dependency specification → deterministic preprocessing → single regeneration command → column/schema checks → data provenance → output checks`
+```bash
+python -m pip install -r requirements.txt
+MPLBACKEND=Agg python Problem1_of_Project1.py
+```
 
-> A figure proves that an output exists. Reproducible source and scientific validity require additional evidence.
+Outputs are written to `problem1_outputs/`. The archived figures remain artifact-verifiable but not yet source-reproducible until their equivalence to regenerated outputs is verified. Dataset provenance and clinical validity remain unverified.
+
+## Resources
+
+[Technical report](Project1_Dossiya.pdf) · [Dataset](heart1.csv) · [Python source](Problem1_of_Project1.py) · [Dependencies](requirements.txt) · [MIT License](LICENSE)
