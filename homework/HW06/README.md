@@ -12,8 +12,8 @@ Archived maximum absolute error: 2.853 × 10⁻⁷ for the reported exact-soluti
 
 ## Implementation
 
-Prepared source files: hw6.py; HW_M10_Dossiya_Dakou_code_cells_only.ipynb.
+[HW_M10_Dossiya_Dakou_code_cells_only.ipynb](HW_M10_Dossiya_Dakou_code_cells_only.ipynb) · [hw6.py](hw6.py)
 
 Dependencies: NumPy, SciPy, Matplotlib.
 
-Source bundle prepared from original coursework; publication of these files remains pending transfer and course-permission review. Results are archived coursework outcomes.
+Published source is based on the original coursework. Results are archived coursework outcomes.

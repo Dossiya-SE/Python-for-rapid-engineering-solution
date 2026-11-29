@@ -14,4 +14,4 @@
 | [HW09](HW09/README.md) | Object-Oriented Scientific Calculator |
 | [additional](additional/README.md) | Majority-Vote Ensemble Learning |
 
-The original algorithms are retained in the prepared coursework bundle. Duplicate versions, cached notebook outputs and private identifiers are excluded from that bundle. HW05 and a distinct HW10 implementation were not established from the selected archive.
+The original algorithms are retained in the published coursework. Duplicate versions, cached notebook outputs and private identifiers are excluded from the published selection. HW05 and a distinct HW10 implementation were not established from the selected archive.

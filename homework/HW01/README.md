@@ -12,8 +12,8 @@ Integer algorithms and frequency-domain computation.
 
 ## Implementation
 
-Prepared source files: hw1-1.py; hw1_591-1.py.
+[hw1-1.py](hw1-1.py) · [hw1_591-1.py](hw1_591-1.py)
 
 Dependencies: NumPy.
 
-Source bundle prepared from original coursework; publication of these files remains pending transfer and course-permission review. Results are archived coursework outcomes.
+Published source is based on the original coursework. Results are archived coursework outcomes.

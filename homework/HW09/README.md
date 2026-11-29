@@ -12,8 +12,8 @@ Object-oriented numerical computation and function visualization.
 
 ## Implementation
 
-Prepared source files: Dossiya_Dakou_HW_M13_GUI_Front_Fix.py; Dossiya_Dakou_HW_M13_Boxed_Aligned_Cells.ipynb.
+[Dossiya_Dakou_HW_M13_Boxed_Aligned_Cells.ipynb](Dossiya_Dakou_HW_M13_Boxed_Aligned_Cells.ipynb) · [Dossiya_Dakou_HW_M13_GUI_Front_Fix.py](Dossiya_Dakou_HW_M13_GUI_Front_Fix.py)
 
 Dependencies: Tkinter, Matplotlib.
 
-Source bundle prepared from original coursework; publication of these files remains pending transfer and course-permission review. Results are archived coursework outcomes.
+Published source is based on the original coursework. Results are archived coursework outcomes.

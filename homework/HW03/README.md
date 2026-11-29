@@ -12,8 +12,8 @@ Circuit-network modeling using $Ax=b$.
 
 ## Implementation
 
-Prepared source files: hw3.py; HW3_MNA_full_updated_code_only_recommended_comments.ipynb.
+[HW3_MNA_full_updated_code_only_recommended_comments.ipynb](HW3_MNA_full_updated_code_only_recommended_comments.ipynb) · [hw3.py](hw3.py)
 
 Dependencies: NumPy; course-supplied netlist parser and component definitions (not distributed).
 
-Source bundle prepared from original coursework; publication of these files remains pending transfer and course-permission review. Results are archived coursework outcomes.
+Published source is based on the original coursework. Results are archived coursework outcomes.

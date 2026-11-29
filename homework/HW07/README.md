@@ -12,8 +12,8 @@ Random sampling and precision-dependent convergence experiments for π estimatio
 
 ## Implementation
 
-Prepared source files: hw7.py; HW_M11_Dossiya_Dakou_same_style.ipynb.
+[HW_M11_Dossiya_Dakou_same_style.ipynb](HW_M11_Dossiya_Dakou_same_style.ipynb) · [hw7.py](hw7.py)
 
 Dependencies: NumPy.
 
-Source bundle prepared from original coursework; publication of these files remains pending transfer and course-permission review. Results are archived coursework outcomes.
+Published source is based on the original coursework. Results are archived coursework outcomes.

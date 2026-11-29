@@ -33,6 +33,6 @@ Number theory, numerical quadrature, modified nodal analysis, Monte Carlo simula
 
 ## Reproducibility
 
-EDA, HSPICE and final classifier source are available. Additional coursework source is prepared but pending transfer and course-permission review. Original EDA source replaced placeholder code; archived figures remain artifact-verifiable but not yet source-reproducible until equivalence is checked. Correlation is used here as an **association diagnostic**, not evidence of causation.
+EDA, HSPICE and final classifier source are available. Additional coursework scripts, notebooks and selected results are available in the linked project and homework directories. Some inputs and licensed software are not distributed. Original EDA source replaced placeholder code; archived figures remain artifact-verifiable but not yet source-reproducible until equivalence is checked. Correlation is used here as an **association diagnostic**, not evidence of causation.
 
 [Dependencies](requirements.txt) · [MIT License](LICENSE)

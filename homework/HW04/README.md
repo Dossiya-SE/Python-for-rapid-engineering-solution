@@ -12,8 +12,8 @@ Stochastic modeling and communication-system simulation.
 
 ## Implementation
 
-Prepared source files: hw4.py; HW4_591.py; HW_M4_Retirement_Wealth_Simulator.ipynb.
+[HW4_591.py](HW4_591.py) · [HW_M4_Retirement_Wealth_Simulator.ipynb](HW_M4_Retirement_Wealth_Simulator.ipynb) · [hw4.py](hw4.py)
 
 Dependencies: NumPy, Matplotlib, Tkinter.
 
-Source bundle prepared from original coursework; publication of these files remains pending transfer and course-permission review. Results are archived coursework outcomes.
+Published source is based on the original coursework. Results are archived coursework outcomes.
