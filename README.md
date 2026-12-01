@@ -1,5 +1,11 @@
 # Python for Rapid Engineering Solutions
 
+## Scientific abstract
+
+**Scope and maturity:** Scientific computing · academic coursework.
+
+Implements numerical linear algebra, quadrature, ODE solvers, nonlinear estimation, statistical learning, and discrete engineering optimization in Python. Archived coursework includes classification accuracy of 86.42%, PCA/MLP accuracy of 85.71% at 11 components, and diode ideality factor 1.07. Some inputs and licensed tools are unavailable; archived results are not uniformly independently reproducible.
+
 **Scientific Computing · Statistical Learning · Engineering Optimization**
 
 EEE 591 | Arizona State University
