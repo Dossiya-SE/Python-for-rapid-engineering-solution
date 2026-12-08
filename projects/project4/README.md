@@ -24,7 +24,7 @@ Python generates each netlist, invokes HSPICE, extracts the measured delay and s
 | Minimum propagation delay | 0.7174 ns |
 | Single-inverter baseline | 64.10 ns |
 
-The CSV and terminal output agree at the reported precision. This is a discrete sweep optimum, not a demonstrated global optimum.
+The evidence-integrity workflow checks all 36 archived design pairs, positive finite delays, agreement with terminal output and the discrete minimum. This verifies archived outputs, not independent HSPICE simulation or a global optimum.
 
 ## Resources and execution
 
